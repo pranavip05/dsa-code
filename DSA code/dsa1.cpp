@@ -35,25 +35,25 @@ int main(){
         cin>>choice;
 
         switch(choice){
-            case '1':
+            case 'a':
             cout<<"enter name:";
             cin>>name;
             cout<<"enter number:";
             cin>>number;
             telephonebook.addcontact(name,number);
             break;
-            case '2':
+            case 'b':
             cout<<"enter name to find:";
             cin>>name;
             cout<<"number:"<<telephonebook.findcontact(name)<<endl;
             break;
-            case '3':
+            case 'c':
             cout<<"existing...\n";
             break;
             default:
             cout<<"invalid choice\n";
 
         }   
-    }while(choice !='3');
+    }while(choice !='c');
         return 0;
 }
